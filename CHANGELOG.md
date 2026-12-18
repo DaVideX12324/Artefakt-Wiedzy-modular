@@ -12,6 +12,7 @@ Istotne zmiany platformy (host) i aktualizacje dołączonych modułów. Szczegó
 - Domyślne zestawy „w grze” można ustawić w projekcie (`application/quiz/default_active_sets`, bez tego jak dotąd tylko „Informatyka – szkoła podstawowa”) — BitBomber samodzielny włącza oba zestawy informatyki.
 
 ### Naprawiono
+- Pytania: poprawna odpowiedź po błędzie miała podwójny przedrostek („Poprawna odpowiedź: Poprawne: …”).
 - BitBomber: odpowiedzi gracza 2 na klawiaturze numerycznej były przesunięte (`project.godot`: Num+ / Num 0 / Num 1 / Num 2 zamiast Num 1–4), bomba gracza 2 pod Ctrl zamiast Num 0.
 
 ## [0.9.15-beta] — 2026-11-24
