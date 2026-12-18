@@ -22,7 +22,7 @@ const FILES: Array[String] = [
 	"res://resources/data/question_set_template.json",
 ]
 const I18N_SOURCE := "res://resources/i18n/pl.json"
-const I18N_PREFIXES: Array[String] = ["host.question_editor.", "host.quiz.", "host.options.set_"]
+const I18N_PREFIXES: Array[String] = ["host.question_editor.", "host.quiz.", "host.options.set_", "host.options.questions_count."]
 
 var _ext_path_re := RegEx.create_from_string("(\\[ext_resource[^\\]]*?) uid=\"uid://[a-z0-9]+\"")
 var _abs_path_re := RegEx.create_from_string("path=\"(res://[^\"]+)\"")
