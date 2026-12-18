@@ -7,6 +7,7 @@ Istotne zmiany platformy (host) i aktualizacje dołączonych modułów. Szczegó
 ## [Unreleased]
 
 ### Zmieniono
+- Silnik: Godot 4.7.2 → 4.8. Wbudowany skrót Alt+Enter (pełny ekran) wyłączony — trybem okna steruje gra (Opcje).
 - BitBomber: 1.0.0 → 1.0.2, commit `3afd001` — wybór kilku zestawów pytań naraz, pytania z power-upów w kolejce (zamiast przepadać), zmiana klawiszy i Opcje w stylu menu w grze samodzielnej, wszystkie zestawy pytań także samodzielnie, czytelniejszy quiz rywalizacji.
 - Domyślne zestawy „w grze” można ustawić w projekcie (`application/quiz/default_active_sets`, bez tego jak dotąd tylko „Informatyka – szkoła podstawowa”) — BitBomber samodzielny włącza oba zestawy informatyki.
 
